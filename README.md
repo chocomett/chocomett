@@ -1,6 +1,6 @@
 ### Hi, I'm Matthew Florentino 👋
 
-A beginner who loves coding and tries to become a CEO.
+A beginner who loves coding and tries to become a CTO.
 
 🔭 I’m currently working on something cool! \
 🌱 I’m currently learning **Web Developer Stack and SQL**.\
